@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "kecikafa",
+  "version": "1.0.0",
+  "name": "Keçi Kafa",
+  "description": "Geceleri dolaşan bir korku yaratığı.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.korku.kecikafa.KeciKafa"
+    ],
+    "client": [
+      "com.korku.kecikafa.client.KeciKafaClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
